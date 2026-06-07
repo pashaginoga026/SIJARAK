@@ -61,16 +61,12 @@ $active_menu = 'laporan';
 
       <?php if ($l['latitude'] && $l['longitude']): ?>
         <div class="card">
-          <div class="card-header"><h2>🗺️ Lokasi di Peta</h2></div>
-          <div class="card-body" style="padding:0">
-            <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-            <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-            <div id="map" style="height:260px;border-radius:0 0 var(--radius-lg) var(--radius-lg)"></div>
-            <script>
-              document.addEventListener('DOMContentLoaded', function() {
-                initMap(<?= $l['latitude'] ?>, <?= $l['longitude'] ?>, <?= json_encode(sanitize($l['judul'])) ?>);
-              });
-            </script>
+          <div class="card-header"><h2>📍 Lokasi Koordinat</h2></div>
+          <div class="card-body">
+            <ul class="info-list">
+              <li><span class="label">Latitude</span><span class="value"><?= htmlspecialchars($l['latitude']) ?></span></li>
+              <li><span class="label">Longitude</span><span class="value"><?= htmlspecialchars($l['longitude']) ?></span></li>
+            </ul>
           </div>
         </div>
       <?php endif; ?>

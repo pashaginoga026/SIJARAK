@@ -94,12 +94,3 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 });
 
-// Map init (Leaflet, if loaded)
-function initMap(lat, lng, title) {
-  if (typeof L === 'undefined') return;
-  const map = L.map('map').setView([lat, lng], 16);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '© OpenStreetMap contributors'
-  }).addTo(map);
-  L.marker([lat, lng]).addTo(map).bindPopup(title).openPopup();
-}

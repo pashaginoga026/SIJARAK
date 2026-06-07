@@ -71,9 +71,9 @@ $active_menu = 'kelompok';
       <div class="member-grid">
         <?php
         $members = [
-          ['inisial'=>'PAG','nama'=>'Pasha Anugerah Ginoga','nim'=>'240211060050','peran'=>'Ketua / Backend Dev','warna'=>'#E8F5EE','warna_teks'=>'#1B6B4A','deskripsi'=>'Bertanggung jawab atas arsitektur sistem, database, dan logika backend PHP.'],
-          ['inisial'=>'MACR','nama'=>'Marcho Aleandro Cristian Roring','nim'=>'240211060072','peran'=>'Frontend Developer','warna'=>'#DBEAFE','warna_teks'=>'#1E40AF','deskripsi'=>'Mengimplementasikan desain menjadi kode HTML, CSS, dan JavaScript vanilla.'],
-          ['inisial'=>'RI','nama'=>'Rehan Ibrahim','nim'=>'240211060078','peran'=>'Database Admin','warna'=>'#FCE7F3','warna_teks'=>'#9D174D','deskripsi'=>'Merancang skema database MySQL dan memastikan integritas data aplikasi.'],
+          ['inisial'=>'PAG','nama'=>'Pasha Anugerah Ginoga','nim'=>'240211060050','peran'=>'Teknik Informatika','warna'=>'#E8F5EE','warna_teks'=>'#1B6B4A','deskripsi'=>''],
+          ['inisial'=>'MACR','nama'=>'Marcho Aleandro Cristian Roring','nim'=>'240211060072','peran'=>'Teknik Informatika','warna'=>'#DBEAFE','warna_teks'=>'#1E40AF','deskripsi'=>''],
+          ['inisial'=>'RI','nama'=>'Rehan Ibrahim','nim'=>'240211060078','peran'=>'Teknik Informatika','warna'=>'#FCE7F3','warna_teks'=>'#9D174D','deskripsi'=>''],
         ];
         foreach ($members as $m): ?>
           <div class="member-card">
@@ -99,7 +99,7 @@ $active_menu = 'kelompok';
           ['⚡','JavaScript','Interaktivitas frontend'],
           ['🐘','PHP 8','Backend & logika server'],
           ['🗄️','MySQL','Database relasional'],
-          ['🗺️','Leaflet.js','Peta interaktif OpenStreetMap'],
+          ['🗺️','GPS','Koordinat lokasi tanpa library eksternal'],
         ] as $t): ?>
           <div style="text-align:center;padding:16px;background:var(--bg);border:1px solid var(--border);border-radius:var(--radius)">
             <div style="font-size:26px;margin-bottom:6px"><?= $t[0] ?></div>
